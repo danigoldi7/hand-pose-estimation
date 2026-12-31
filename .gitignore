@@ -1,0 +1,16 @@
+# secrets
+.env
+# environments (no trailing slash on .venv: it may be a symlink)
+.venv
+.venv.nosync/
+# data and caches
+datasets/
+*.cache
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+wandb/
+# downloaded base weights and resume checkpoints (best.pt is kept)
+/yolo26*.pt
+last.pt
+epoch*.pt

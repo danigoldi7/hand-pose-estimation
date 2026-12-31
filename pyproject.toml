@@ -1,0 +1,23 @@
+[project]
+name = "hand-pose-estimation"
+version = "0.1.0"
+description = "YOLOv26 Hand Keypoint Detection and Tracking Lab"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "torch>=2.0.0",
+    "torchvision>=0.15.0",
+    "ultralytics>=8.4.78",
+    "wandb>=0.16.0",
+    "python-dotenv>=1.0.0",
+    "opencv-python>=4.8.0",
+    "albumentations>=1.4.0",
+    "matplotlib>=3.8.0",
+    "pandas>=2.0.0",
+    "ipykernel>=6.0.0",
+]
+
+[tool.uv]
+package = false
+# albumentations pulls in the headless OpenCV build, which overwrites cv2 and removes imshow
+override-dependencies = ["opencv-python-headless ; sys_platform == 'never'"]
