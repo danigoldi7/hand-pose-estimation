@@ -11,3 +11,7 @@ uv run python detect.py               # after training: records successful_attem
 ```
 
 All code and explanations are in `hand_pose_lab.ipynb`. The baseline model was trained on COCO people (17 body joints), so it has no notion of finger joints; that is the failure the first video shows.
+
+## Credits
+
+The code and explanations in this repository were prepared with the help of Claude Code (AI). The webcam recording is my own. The assignment and the original code it is based on were provided by the course.
